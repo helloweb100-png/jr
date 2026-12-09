@@ -234,6 +234,21 @@ html.js.hero-in .hero__content .chip,html.js.hero-in .hero__content .hero__sub,h
 .cota{position:absolute;width:90px;height:90px;color:var(--navy);opacity:.35;pointer-events:none}
 .cota--tl{left:12px;top:12px}.cota--br{right:12px;bottom:12px}
 @media(min-width:900px){.manifest__grid{grid-template-columns:3fr 9fr;gap:60px}.cota{width:140px;height:140px}}
+/* Mascota (dentro de Nosotros): panel oscuro con la mascota apoyada en el sello */
+.mascot{position:relative;margin-top:clamp(48px,8vw,96px)}
+.mascot__panel{position:relative;display:grid;gap:8px;align-items:center;padding:44px 24px 0;border-radius:28px;overflow:hidden;color:var(--tl);background:radial-gradient(ellipse at 70% 55%,var(--navy) 0,var(--ink) 72%);box-shadow:0 30px 60px -32px rgba(21,24,127,.7)}
+.mascot__panel::before{content:"";position:absolute;left:0;right:0;top:0;height:8px;background:var(--hazard)}
+.mascot__fig{order:2;display:flex;justify-content:center;align-items:flex-end}
+.mascot__fig img{display:block;width:min(100%,360px);height:auto;filter:drop-shadow(0 0 36px rgba(255,176,0,.22))}
+.mascot__h{font-family:var(--f-d);font-weight:800;text-transform:uppercase;letter-spacing:.01em;line-height:.92;font-size:clamp(2.6rem,8vw,4.6rem);margin:0}
+.light .mascot__h em{color:var(--amber);font-size:1.05em}
+.mascot__p{color:var(--tlm);margin-top:18px;max-width:46ch}
+@media(min-width:900px){
+  .mascot__panel{grid-template-columns:5fr 6fr;gap:48px;padding:8px 64px 0 48px}
+  .mascot__fig{order:0}
+  .mascot__fig img{width:min(100%,440px)}
+  .mascot__txt{padding-block:56px}
+}
 
 /* ---------- capacidades ---------- */
 .cap .wrap>.h2{margin-bottom:48px}
